@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Automotive Market Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- D3.js Library -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Automotive Market Explorer</h1>
+        <p>Interactive Vehicle Performance & Market Analysis</p>
+    </header>
+
+    <main>
+
+        <section class="filters">
+            <h2>Explore Vehicle Data</h2>
+
+            <label for="manufacturer">Manufacturer:</label>
+            <select id="manufacturer">
+                <option value="All">All Manufacturers</option>
+            </select>
+
+            <label for="year">Model Year:</label>
+            <select id="year">
+                <option value="All">All Years</option>
+            </select>
+
+            <button id="reset">Reset Filters</button>
+        </section>
+
+        <section class="summary">
+            <div class="summary-card">
+                <h3>Total Vehicles</h3>
+                <p id="totalVehicles">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Average MSRP</h3>
+                <p id="averagePrice">$0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Average Horsepower</h3>
+                <p id="averageHP">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Average City MPG</h3>
+                <p id="averageMPG">0</p>
+            </div>
+        </section>
+
+        <section class="charts">
+
+            <div class="chart-card">
+                <h2>Average Price by Manufacturer</h2>
+                <svg id="priceChart"></svg>
+            </div>
+
+            <div class="chart-card">
+                <h2>Horsepower vs. Vehicle Price</h2>
+                <svg id="scatterChart"></svg>
+            </div>
+
+            <div class="chart-card">
+                <h2>Fuel Efficiency Comparison</h2>
+                <svg id="mpgChart"></svg>
+            </div>
+
+            <div class="chart-card">
+                <h2>Average Vehicle Price by Year</h2>
+                <svg id="yearChart"></svg>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Automotive Market Explorer | N328 Final Project</p>
+        <p>Built using D3.js</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+

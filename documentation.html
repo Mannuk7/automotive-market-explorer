@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Documentation | Automotive Market Explorer</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .documentation {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 35px;
+            background: white;
+            border-radius: 12px;
+            line-height: 1.8;
+        }
+
+        .documentation h2 {
+            color: #172b4d;
+            margin: 30px 0 12px;
+        }
+
+        .documentation p {
+            color: #475569;
+            margin-bottom: 15px;
+        }
+
+        .documentation li {
+            margin: 8px 0 8px 25px;
+            color: #475569;
+        }
+
+        .evidence {
+            background: #f1f5f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .documentation a {
+            color: #2563eb;
+        }
+
+        .video-placeholder {
+            background: #e2e8f0;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .documentation img {
+            max-width: 100%;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Automotive Market Explorer</h1>
+    <p>N328 Final Project Documentation</p>
+</header>
+
+<main class="documentation">
+
+    <h2>1. Project Overview</h2>
+
+    <p>
+        The Automotive Market Explorer is an interactive data visualization
+        project created using D3.js. The purpose of this project is to explore
+        vehicle characteristics and understand how factors such as price,
+        horsepower, fuel efficiency, and model year relate to one another.
+    </p>
+
+    <p>
+        The visualization uses an automotive dataset containing information
+        about manufacturers, vehicle models, MSRP, engine horsepower,
+        cylinders, transmission types, vehicle sizes, and fuel economy.
+    </p>
+
+    <h2>2. Research Questions</h2>
+
+    <ul>
+        <li>Which manufacturers have the highest average vehicle prices?</li>
+        <li>Is there a relationship between horsepower and vehicle price?</li>
+        <li>Which manufacturers offer better fuel efficiency?</li>
+        <li>How does average vehicle price vary by model year?</li>
+        <li>How do vehicle characteristics differ across manufacturers?</li>
+    </ul>
+
+    <h2>3. Design Process</h2>
+
+    <p>
+        I started by selecting an automotive dataset that contained several
+        useful numerical and categorical attributes. I then identified
+        questions that could be answered through data visualization.
+    </p>
+
+    <p>
+        My initial design idea was to create a dashboard with multiple charts
+        instead of presenting the information in separate static graphs.
+        I decided to include summary statistics at the top and arrange
+        four visualizations underneath them.
+    </p>
+
+    <p>
+        I also included manufacturer and model-year dropdown filters.
+        During development, I tested the charts and adjusted the layout
+        to make the dashboard easier to explore.
+    </p>
+
+    <div class="evidence">
+    <strong>Initial Design Sketch:</strong>
+    <p>
+        This was my initial hand-drawn concept for the dashboard.
+        I planned the filters, summary cards, and four chart areas
+        before implementing the visualization in D3.js.
+    </p>
+
+    <img src="images/Design%20Sketch.png"
+        alt="Initial automotive dashboard design sketch">      
+    </div>
+
+    <h2>4. Design Rationale</h2>
+
+    <p>
+        I chose a dashboard layout because it allows users to compare
+        several vehicle characteristics without switching between pages.
+        The summary cards provide an overview of the dataset, while the
+        charts allow users to investigate individual patterns.
+    </p>
+
+    <p>
+        The horizontal bar chart compares average MSRP across manufacturers.
+        It makes it easier to identify which manufacturers have more
+        expensive vehicles.
+    </p>
+
+    <p>
+        The scatterplot compares horsepower and MSRP. Each point represents
+        a vehicle, allowing users to explore possible relationships between
+        engine performance and price.
+    </p>
+
+    <p>
+        The grouped bar chart compares city and highway MPG. Different colors
+        distinguish the two measurements.
+    </p>
+
+    <p>
+        The line chart displays average MSRP across model years, helping
+        users explore how vehicle prices vary over time.
+    </p>
+
+    <p>
+        I used a navy and white color scheme to keep the dashboard
+        professional and readable. Blue and teal distinguish important
+        chart elements.
+    </p>
+
+    <h2>5. Interactivity</h2>
+
+    <p>
+        The dashboard includes manufacturer and model-year dropdown filters.
+        Selecting a filter updates the summary statistics and all four
+        visualizations.
+    </p>
+
+    <p>
+        Hovering over chart elements displays tooltips containing additional
+        information about the selected manufacturer, vehicle, or value.
+        A reset button allows users to return to the complete dataset.
+    </p>
+
+    <h2>6. Data Exploration and Findings</h2>
+
+    <p>
+        The dashboard initially displayed 11,914 vehicle records, with an
+        average MSRP of approximately $40,595, average horsepower of
+        approximately 249 HP, and average city fuel efficiency of
+        approximately 19.7 MPG.
+    </p>
+
+    <p>
+        The manufacturer price chart showed noticeable differences in
+        average vehicle prices. The scatterplot also allowed me to examine
+        how vehicle prices vary across horsepower levels.
+    </p>
+
+    <p>
+        The fuel efficiency chart showed differences between city and
+        highway MPG across manufacturers. The line chart displayed
+        substantial variation in average MSRP across model years.
+    </p>
+
+    <p>
+        These observations demonstrate how interactive visualizations
+        can make patterns and comparisons easier to identify.
+    </p>
+
+    
+    <div class="evidence">
+    <strong>Full Dashboard:</strong>
+    <p>Interactive Automotive Market Explorer displaying all four D3 visualizations.</p>
+
+    <img
+        src="images/dashboard.png"
+        alt="Automotive Market Explorer dashboard with four interactive D3 charts">
+    </div>
+
+
+    <h2>7. Technologies Used</h2>
+
+    <ul>
+        <li>D3.js Version 7</li>
+        <li>JavaScript</li>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>CSV Dataset</li>
+        <li>Visual Studio Code</li>
+    </ul>
+
+    <h2>8. Video Demonstration</h2>
+
+    <p>
+        The following video demonstrates the interactive dashboard,
+        including the filters, charts, tooltips, and findings.
+    </p>
+
+    <div class="video-placeholder">
+        <p>Your YouTube demonstration will appear here.</p>
+        <p>Replace this section with your embedded YouTube video.</p>
+    </div>
+
+    <h2>9. Conclusion</h2>
+
+    <p>
+        This project gave me practical experience using D3.js to load,
+        clean, analyze, and visualize data. Building the interactive
+        dashboard helped me understand how different chart types can
+        communicate information and support data exploration.
+    </p>
+
+    <p>
+        The project also demonstrated the importance of interactive
+        filtering and visual design when exploring a large dataset.
+    </p>
+
+</main>
+
+<footer>
+    <p>Automotive Market Explorer | N328 Final Project</p>
+</footer>
+
+</body>
+</html>
